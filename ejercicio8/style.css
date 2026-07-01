@@ -1,0 +1,26 @@
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+
+    /* Valores posibles:
+       flex-start | flex-end | center |
+       space-between | space-around | stretch
+    */
+
+    background-color: #f3e5f5;
+    height: 400px;
+    gap: 10px;
+}
+
+.item{
+    background-color: #8e24aa;
+    color: white;
+    font-size: 1.5rem;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
